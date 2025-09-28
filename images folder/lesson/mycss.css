@@ -1,0 +1,13 @@
+.class{
+    border: 2px solid black;
+     margin: auto;
+     width: 800px;
+     border-radius: 10px;
+     text-align: center;
+     padding: 100px;
+}
+#p1{
+    font-size: 90px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
